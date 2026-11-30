@@ -1,3 +1,16 @@
+# 85
+
+- `T: Send`：所有权可以**转移到另一个线程**
+- `T: Sync`：`&T`（共享引用）可以**在多个线程同时使用**
+- Mutex 就是用来包装非 Sync 的 Send 类型做跨线程共享
+
+# 84
+
+1. `Box`：独占、堆分配，最基础
+2. `Rc`：多所有者、单线程、不可变共享；`clone` 增加计数
+3. `RefCell`：内部可变性、运行时借用检查、单线程；常配 `Rc`
+4. `Arc`：Rc 的线程安全版，原子计数；多线程共享；搭配 `Mutex` 才可以改
+
 # 83
 
 `Resource` A type that can be inserted into a World as a singleton.
