@@ -1,3 +1,7 @@
+# 304
+
+[Rate my Photo](https://rate-my-photo.com/)
+
 # 303
 
 素体总结
